@@ -1,0 +1,22 @@
+<LinearLayout
+    android:orientation="vertical"
+    android:padding="10dp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <TextView
+        android:text="🔐 Encrypted Chat"
+        android:textSize="20sp"/>
+
+    <ListView
+        android:id="@+id/chatList"
+        android:layout_weight="1"
+        android:layout_height="0dp"/>
+
+    <EditText
+        android:id="@+id/messageInput"
+        android:hint="Type message"/>
+
+    <Button
+        android:id="@+id/sendBtn"
+        android:text="Send"/>
+</LinearLayout>
